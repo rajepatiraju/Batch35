@@ -1,0 +1,7 @@
+git init
+>git config --global user.name "raju"
+>git config --global user.email "raju.rayepati@sasi.ac.in"
+>git add .
+>git commit -m "files added to new repo"
+>git remote add origin "https://github.com/rajepatiraju/batch-35-repo.git"
+>git push -u origin master

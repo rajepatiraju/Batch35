@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+    <head><title>forms</title>
+    <link rel="stylesheet" href="forms.css"></head>
+    <body>
+        <fieldset>
+            <legend>Registration</legend>
+            <form name="regform"></form>
+            <table>
+                <tr>
+                    <td>first name</td>
+                <td>
+                    <input type="text" name="fname" placeholder="enter first name">
+                </td>
+            <td>
+                <span>(****enter valid first name****)</span>
+            </td>
+            </tr>
+
+            <tr>
+                <td>last name</td>
+                <td>
+                    <input type="text" name="lname" placeholder="enter last name">
+                </td>
+            <td>
+                <span>(****enter valid last name****)</span>
+            </td>
+            </tr>
+
+            <tr>
+                <td>password</td>
+                <td>
+                    <input type="password" name="password" placeholder="enter password">
+                </td>
+            <td>
+                <span>(****enter valid password***)</span>
+            </td>
+            </tr>
+
+            <tr>
+                <td>conform password</td>
+                <td>
+                    <input type="password" name="cpw" placeholder="enter conform">
+                </td>
+            <td>
+                <span>(****password and conform password must be same****)</span>
+            </td>
+            </tr>
+
+            <tr>
+                <td>email</td>
+                <td>
+                    <input type="email" name="user email" placeholder="enter email">
+                </td>
+            <td>
+                <span>(****enter valid email****)</span>
+            </td>
+        </tr>
+
+        <tr>
+            <td><label>gender</label></td>
+            <td>
+                <input type="radio" name="gender" value="male">male
+            <input type="radio" name="gender" value="female">female</td>
+            <td><span>(** gendre***)</span></td>
+        </tr>
+
+
+        <tr>
+                <td rowspan="2"><label>languages</label></td>
+                <td><input type="checkbox" name="languages" value="c"> lanc 
+                <input type="checkbox" name="languages" value="python"> python</td>
+                <td><span>(select one language)</span></td>
+            </tr>
+
+            <tr>
+                <td>
+                <input type="checkbox" name="java" value="java">java
+                <input type="checkbox" name="python" value="py" >python                    
+            </td>
+        </tr>
+
+            <tr>
+                <td>
+                <label>country</label>
+                
+            </td>
+        <td><select name="country">
+                  <option value="">select country</option>
+                  <option value="ind">india</option>
+                   <option value="usa">america</option>
+                    <option value="uk">landon</option>
+                     <option value="japan">japan</option>
+                      <option value="aus">australia</option>
+              </select>
+            </td>
+                </tr>
+
+          <tr>
+            <td><label>DOB</label></td>
+            <td><input type="date" name="udob"></td>
+            <td><span>(enter valid DOB)</span>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label>time</label></td>
+        <td><input type="time" name="ptime"></td>
+    <td><span>(enter valid time)</span></td>
+</tr>
+
+    <tr
+    ><td><label>fav color</label></td>
+    <td><input type="color" name="favcolor"></td>
+<td><span>(enter fav color)</span></td>
+</tr>
+
+<tr
+><td><label>resume</label></td>
+<td><input type="file" name="resume"></td>
+<td><span>(enter pdf format)</span></td>
+</tr>
+
+
+<tr>
+    <td><label>Address</label></td>
+<td><textarea name="addr" cols="" rows=""></textarea></td>
+<td><span>enter valid adress</span></td>
+</tr>
+
+<tr>
+    <td><input type="submit" value="register"></td>
+<td><input type="reset" value="clear"></td>
+<td></td>
+</tr>
+
+            </table>
+        </fieldset>
+    </body>
+</html>
+
