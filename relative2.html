@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head><title>relative</title>
+    <style>
+        .common{
+            position: relative;
+             border: 2px solid black;
+            width: 100px;
+            height: 100px;
+
+        }
+        .c1{
+            background-color: aqua;
+             position: relative;
+            left:80px ;
+            top: 80px;
+            z-index: 5;
+        }
+        .c2{
+            background-color: bisque;
+             position: relative;
+            left: 60px;
+            bottom: 40px;
+            z-index: 4;
+        }
+        .c3{
+            background-color: lightblue;
+             position: relative;
+            left: 40px;
+            bottom: 160px;
+
+            z-index: 3;
+        }
+        .c4{
+            background-color: lightgrey;
+             position: relative;
+            left: 20px;
+            bottom: 280px;
+            z-index: 2
+            ;
+        }
+        .c5{
+            background-color: lightpink;
+             position: relative;
+            bottom: 400px;
+            z-index: 1;
+        }
+    </style></head>
+    <body>
+        <div class="common c1">1</div>
+           <div class="common c2">2</div>
+              <div class="common c3">3</div>
+                 <div class="common c4">4</div>
+                    <div class="common c5">5</div>
+
+    </body>
+</html>
